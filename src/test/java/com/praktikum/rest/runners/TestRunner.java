@@ -1,4 +1,4 @@
-package com.praktikum.rest.config.runners;
+package com.praktikum.rest.runners;
 
 public class TestRunner {
 }
